@@ -1,6 +1,7 @@
 <p align="center"><img src="screenshots/logo.png" alt="Stardock Fences 2026 logo" width="96"></p>
 <h1 align="center">Stardock Fences 2026</h1>
 <p align="center">Desktop organizer for Windows that sorts icons into movable fences, shows folder contents through Folder Portals and reveals the desktop with Peek</p>
+<p align="center"><b>Stardock Fences 2026 7.0 — free download for Windows 10/11 (full version, offline installer, x64)</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-BSD--3--Clause-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
@@ -108,6 +109,14 @@ It is a fence that shows the live contents of a folder on the desktop. Files add
 Yes. Layouts store fence position, size and pages for a monitor configuration, and Fences loads the matching layout when the display setup changes.
 
 </details>
+
+<details>
+<summary>Where can I download Stardock Fences 2026 for Windows 11/10?</summary>
+
+Use the download button on this page — it opens the Stardock Fences 2026 7.0 offline installer guide for Windows 10/11 (x64) with system requirements, screenshots and FAQ. Keywords: fences 2026 free download, fences 2026 download for Windows.
+
+</details>
+
 
 ## Notes
 
