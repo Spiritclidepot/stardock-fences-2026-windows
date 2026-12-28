@@ -1,12 +1,14 @@
 <p align="center"><img src="screenshots/logo.png" alt="Stardock Fences 2026 logo" width="96"></p>
 <h1 align="center">Stardock Fences 2026</h1>
 <p align="center">Desktop organizer for Windows that sorts icons into movable fences, shows folder contents through Folder Portals and reveals the desktop with Peek</p>
-<p align="center"><b>Stardock Fences 2026 7.0 — free download for Windows 10/11 (full version, offline installer, x64)</b></p>
+<p align="center"><b>Stardock Fences 2026 7.0 — free download for Windows 10/11 (full version, offline installer, x64) · Updated December 2026</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-BSD--3--Clause-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
   <img alt="Version" src="https://img.shields.io/badge/version-7.0-informational">
 </p>
+
+<p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
@@ -18,35 +20,36 @@ Version 7 keeps the Folder Portals feature that shows the live contents of any f
 
 ## Screenshots
 
-![Stardock Fences 7 organizing desktop icons into labelled fences on Windows 11](screenshots/fences_desktop.jpg)
+![Stardock Fences 7 organizing desktop icons into labelled fences on Windows 11](screenshots/fences-2026-1.jpg)
 
-![Stardock Fences 7 settings window with Chameleon, Folder Portals, Peek, Tabs, Rollup, Pages and Rules](screenshots/fences_settings.jpg)
+![Stardock Fences 7 settings window with Chameleon, Folder Portals, Peek, Tabs, Rollup, Pages and Rules](screenshots/fences-2026-3.jpg)
 
-![Fences 7 holding a folder of PDF invoices sorted into a desktop fence](screenshots/fences_invoices.jpg)
+![Fences 7 holding a folder of PDF invoices sorted into a desktop fence](screenshots/fences-2026-2.jpg)
 
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
-## What's inside
+## Features
+
 
 - **Fences and auto-sorting:** Icons, files and folders drop into labelled fences, and rules move new items there by file type, name, date or the program they belong to.
-
 - **Folder Portals:** A portal shows the contents of any folder on the desktop and updates as files change, so downloads, project folders or cloud sync directories can be browsed without opening Explorer.
-
 - **Peek at the desktop:** Win+Space hides every open window to show the fences, and pressing it again brings the windows back; the same key can peek at the desktop from the taskbar.
-
 - **Tabs, pages and roll-up:** A fence can hold several tab pages of icons and roll up to its title bar, freeing desktop space when it is not in use while keeping the items one click away.
-
 - **Layouts and monitor profiles:** Layouts save fence positions, sizes and contents for each monitor arrangement, so a laptop, dock and external display each restore their own desktop.
-
 - **Chameleon personalization:** Chameleon matches fence colours and transparency to the wallpaper, and the fence title bars and borders follow the Windows light or dark theme.
-
 - **Desktop search and quick look:** A search bar on a fence filters its icons as you type, and icons can be grouped by date or sorted automatically inside the fence.
-
 - **High DPI and multi-monitor:** Fences scales for mixed DPI displays, spans multiple monitors and supports Windows 10 and Windows 11 on x64 and ARM64.
 
-## How it works
+## What's new in 7.0
+
+- **Fences and auto-sorting**
+- **Folder Portals**
+- **Peek at the desktop**
+- **Tabs, pages and roll-up**
+
+## How to install
 
 1. Press the download button on this page and save the Fences 7 installer for Windows from the landing page, then run the setup and start the 30-day trial or enter a licence key.
 2. Drag desktop icons into a fence to group them, or right-click the desktop and choose New Fence to create an empty titled box and resize it.
@@ -125,6 +128,13 @@ Independent build. This Windows package was assembled by independent maintainers
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
+
+
+*Search tags: fences 2026 · fences 2026 free download · fences 2026 full version · fences 2026 offline installer · fences 2026 windows 11 · fences 2026 windows 10 · fences 2026 setup · fences 2026 x64*
+
+## Credits
+
+This guide and its screenshots were prepared by independent maintainers. Windows is a trademark of Microsoft Corporation. All product names, logos, and brands are property of their respective owners.
 
 ## License
 
