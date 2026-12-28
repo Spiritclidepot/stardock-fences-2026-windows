@@ -11,7 +11,7 @@
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="https://software-expert.cc/download_fences-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 Stardock Fences 2026 is the current version of the desktop organizer for Windows, sold as Fences 7 with a free trial. Fences draws shaded, movable boxes on the desktop that hold shortcuts, files and folders together, so applications, documents and downloads stop mixing into one long column. Each fence can be resized, rolled up, tabbed, paginated and saved into a layout that follows a monitor setup.
@@ -27,7 +27,7 @@ Version 7 keeps the Folder Portals feature that shows the live contents of any f
 ![Fences 7 holding a folder of PDF invoices sorted into a desktop fence](screenshots/fences-2026-2.jpg)
 
 <p align="center">
-  <a href="https://software-expert.cc/download_fences-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Features
@@ -126,7 +126,7 @@ Use the download button on this page — it opens the Stardock Fences 2026 7.0 o
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
 
 <p align="center">
-  <a href="https://software-expert.cc/download_fences-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 
