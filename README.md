@@ -32,7 +32,6 @@ Version 7 keeps the Folder Portals feature that shows the live contents of any f
 
 ## Features
 
-
 - **Fences and auto-sorting:** Icons, files and folders drop into labelled fences, and rules move new items there by file type, name, date or the program they belong to.
 - **Folder Portals:** A portal shows the contents of any folder on the desktop and updates as files change, so downloads, project folders or cloud sync directories can be browsed without opening Explorer.
 - **Peek at the desktop:** Win+Space hides every open window to show the fences, and pressing it again brings the windows back; the same key can peek at the desktop from the taskbar.
@@ -120,7 +119,6 @@ Use the download button on this page — it opens the Stardock Fences 2026 7.0 o
 
 </details>
 
-
 ## Notes
 
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
@@ -128,9 +126,6 @@ Independent build. This Windows package was assembled by independent maintainers
 <p align="center">
   <a href="https://software-expert.cc/download_fences-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
-
-
-*Search tags: fences 2026 · fences 2026 free download · fences 2026 full version · fences 2026 offline installer · fences 2026 windows 11 · fences 2026 windows 10 · fences 2026 setup · fences 2026 x64*
 
 ## Credits
 
